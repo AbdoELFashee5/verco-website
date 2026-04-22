@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verco — Egypt's Trusted Cold Storage Since 1980</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Karla:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:       #0b1d3a;
+      --navy-dark:  #060f1f;
+      --navy-mid:   #122648;
+      --navy-light: #1a3760;
+      --ice:        #e8f4fd;
+      --ice-mid:    #c5dff5;
+      --red:        #c41e3a;
+      --red-dark:   #9c1830;
+      --white:      #ffffff;
+      --off-white:  #f7f9fc;
+      --text-dark:  #1a2744;
+      --text-mid:   #475569;
+      --text-light: #94a3b8;
+      --border:     #dde4ef;
+      --gold:       #f0a500;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Karla', sans-serif;
+      color: var(--text-dark);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, h4, h5 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--navy-dark);
+      border-bottom: 2px solid var(--red);
+      padding: 0 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .nav-logo-icon { width: 44px; height: 44px; }
+
+    .nav-logo-text { display: flex; flex-direction: column; line-height: 1; }
+
+    .nav-logo-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1.4rem;
+      color: var(--white);
+      letter-spacing: 2px;
+    }
+
+    .nav-logo-tagline {
+      font-size: 0.62rem;
+      color: var(--ice-mid);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--ice-mid);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      transition: color 200ms;
+    }
+
+    .nav-links a:hover { color: var(--white); }
+
+    .nav-cta {
+      background: var(--red) !important;
+      color: var(--white) !important;
+      padding: 10px 22px;
+      border-radius: 4px;
+      font-weight: 700 !important;
+      transition: background 200ms !important;
+    }
+
+    .nav-cta:hover { background: var(--red-dark) !important; }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+      background: none;
+      border: none;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 72px;
+      left: 0;
+      right: 0;
+      background: var(--navy-dark);
+      border-bottom: 2px solid var(--red);
+      padding: 24px 5%;
+      z-index: 99;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-menu.open { display: flex; }
+
+    .mobile-menu a {
+      color: var(--ice-mid);
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 500;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      transition: color 200ms;
+    }
+
+    .mobile-menu a:hover { color: var(--white); }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 55%, var(--navy-mid) 100%);
+      min-height: 88vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      padding: 80px 5%;
+      gap: 60px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .hero-content { position: relative; z-index: 2; }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(196,30,58,0.15);
+      border: 1px solid rgba(196,30,58,0.4);
+      color: #fca5a5;
+      padding: 6px 14px;
+      border-radius: 100px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .hero-badge-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--red);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      color: var(--white);
+      margin-bottom: 20px;
+      font-weight: 900;
+    }
+
+    .hero h1 span { color: #fca5a5; }
+
+    .hero-sub {
+      font-size: 1.05rem;
+      color: var(--ice-mid);
+      max-width: 500px;
+      margin-bottom: 40px;
+      font-weight: 300;
+      line-height: 1.75;
+    }
+
+    .hero-ctas { display: flex; gap: 16px; flex-wrap: wrap; }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--red);
+      color: var(--white);
+      padding: 16px 32px;
+      border-radius: 4px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      transition: background 200ms, transform 200ms;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover { background: var(--red-dark); transform: translateY(-1px); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: transparent;
+      color: var(--white);
+      padding: 16px 32px;
+      border-radius: 4px;
+      border: 2px solid rgba(255,255,255,0.3);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      transition: border-color 200ms, background 200ms;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(255,255,255,0.7);
+      background: rgba(255,255,255,0.05);
+    }
+
+    .hero-images {
+      display: flex;
+      gap: 16px;
+      align-items: flex-end;
+      justify-content: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-img-panel {
+      border-radius: 200px 200px 40px 40px;
+      overflow: hidden;
+      background: var(--navy-mid);
+      border: 2px solid rgba(255,255,255,0.08);
+      flex-shrink: 0;
+    }
+
+    .hero-img-panel:nth-child(1) { width: 160px; height: 280px; align-self: flex-start; margin-top: 40px; }
+    .hero-img-panel:nth-child(2) { width: 190px; height: 360px; }
+    .hero-img-panel:nth-child(3) { width: 155px; height: 260px; margin-top: 60px; }
+
+    .hero-img-panel img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.85);
+    }
+
+    .panel-placeholder {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(180deg, var(--navy-light) 0%, var(--navy-mid) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: rgba(255,255,255,0.15);
+      font-size: 0.7rem;
+      letter-spacing: 1px;
+    }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--navy-dark);
+      border-top: 1px solid rgba(255,255,255,0.05);
+      padding: 32px 5%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .trust-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(196,30,58,0.12);
+      border: 1px solid rgba(196,30,58,0.3);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #fca5a5;
+    }
+
+    .trust-text strong {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--white);
+    }
+
+    .trust-text span {
+      font-size: 0.78rem;
+      color: var(--ice-mid);
+      letter-spacing: 0.3px;
+    }
+
+    /* ── SECTIONS COMMON ── */
+    section { padding: 88px 5%; }
+
+    .section-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 3vw, 2.7rem);
+      color: var(--navy-dark);
+      margin-bottom: 16px;
+    }
+
+    .section-sub {
+      font-size: 1.05rem;
+      color: var(--text-mid);
+      max-width: 560px;
+      line-height: 1.75;
+    }
+
+    /* ── SERVICES ── */
+    #services { background: var(--off-white); }
+
+    .services-header { max-width: 600px; margin-bottom: 56px; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 28px;
+      transition: transform 250ms, box-shadow 250ms, border-color 250ms;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--red);
+      transform: scaleX(0);
+      transition: transform 250ms;
+    }
+
+    .service-card:hover::before { transform: scaleX(1); }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(11,29,58,0.1);
+      border-color: var(--ice-mid);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background: var(--ice);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      color: var(--navy);
+    }
+
+    .service-card h3 { font-size: 1.05rem; color: var(--navy-dark); margin-bottom: 10px; }
+    .service-card p { font-size: 0.9rem; color: var(--text-mid); line-height: 1.65; }
+
+    /* ── ABOUT ── */
+    #about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-image-stack { position: relative; }
+
+    .about-img-main {
+      width: 100%;
+      height: 440px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 3px solid var(--border);
+      background: var(--navy-mid);
+    }
+
+    .about-img-main img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .about-img-placeholder {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #122648 0%, #0b1d3a 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: rgba(255,255,255,0.15);
+      font-size: 0.75rem;
+      letter-spacing: 1px;
+    }
+
+    .about-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      background: var(--red);
+      color: var(--white);
+      border-radius: 12px;
+      padding: 20px 24px;
+      font-family: 'Montserrat', sans-serif;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(196,30,58,0.35);
+    }
+
+    .about-badge strong { display: block; font-size: 2.2rem; font-weight: 900; }
+    .about-badge span { font-size: 0.72rem; letter-spacing: 1px; opacity: 0.9; }
+
+    .about-content .section-title { margin-bottom: 20px; }
+
+    .about-text { color: var(--text-mid); line-height: 1.8; margin-bottom: 16px; }
+
+    .about-list {
+      list-style: none;
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .about-list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+      font-weight: 500;
+    }
+
+    .about-list-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--red);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    /* ── WHY US ── */
+    #why-us { background: var(--navy-dark); }
+
+    #why-us .section-title { color: var(--white); }
+    #why-us .section-sub   { color: var(--ice-mid); }
+    #why-us .section-label { color: #fca5a5; }
+
+    .why-header { text-align: center; max-width: 600px; margin: 0 auto 56px; }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .why-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 40px 32px;
+      text-align: center;
+      transition: background 250ms, transform 250ms;
+    }
+
+    .why-card:hover {
+      background: rgba(255,255,255,0.07);
+      transform: translateY(-3px);
+    }
+
+    .why-icon {
+      width: 64px;
+      height: 64px;
+      background: rgba(196,30,58,0.12);
+      border: 1px solid rgba(196,30,58,0.3);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      color: #fca5a5;
+    }
+
+    .why-card h3 { color: var(--white); font-size: 1.05rem; margin-bottom: 12px; }
+    .why-card p  { color: var(--ice-mid); font-size: 0.9rem; line-height: 1.7; }
+
+    /* ── CERTIFICATIONS ── */
+    #certifications { background: var(--off-white); text-align: center; }
+
+    .cert-intro { max-width: 560px; margin: 0 auto 56px; }
+    .cert-intro .section-label,
+    .cert-intro .section-title,
+    .cert-intro .section-sub { text-align: center; }
+
+    .cert-grid {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .cert-card {
+      background: var(--white);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 48px 56px;
+      max-width: 320px;
+      transition: box-shadow 250ms, transform 250ms;
+    }
+
+    .cert-card:hover {
+      box-shadow: 0 12px 40px rgba(11,29,58,0.1);
+      transform: translateY(-3px);
+    }
+
+    .cert-logo-wrap {
+      width: 120px;
+      height: 120px;
+      margin: 0 auto 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cert-logo-wrap img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+    .cert-card h3 { font-size: 1rem; color: var(--navy-dark); margin-bottom: 10px; }
+    .cert-card p  { font-size: 0.88rem; color: var(--text-mid); line-height: 1.65; }
+
+    .iso-badge {
+      width: 100px;
+      height: 100px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+    }
+
+    .iso-badge-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 1.5rem;
+      color: white;
+      letter-spacing: 2px;
+    }
+
+    .iso-badge-sub {
+      font-size: 0.6rem;
+      color: rgba(255,255,255,0.55);
+      letter-spacing: 1.5px;
+    }
+
+    /* ── REVIEWS ── */
+    #reviews { background: var(--white); }
+
+    .reviews-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .google-rating {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: var(--off-white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 24px;
+    }
+
+    .rating-score {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--navy-dark);
+    }
+
+    .rating-stars { display: flex; gap: 4px; }
+    .star { color: var(--gold); width: 20px; height: 20px; }
+    .rating-count { font-size: 0.82rem; color: var(--text-mid); margin-top: 4px; }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--off-white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+
+    .review-stars { display: flex; gap: 3px; margin-bottom: 14px; }
+    .review-star  { color: var(--gold); width: 16px; height: 16px; }
+
+    .review-text {
+      font-size: 0.93rem;
+      color: var(--text-mid);
+      line-height: 1.7;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+
+    .review-author { display: flex; align-items: center; gap: 12px; }
+
+    .review-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .review-name  { font-weight: 600; font-size: 0.9rem; color: var(--text-dark); }
+    .review-date  { font-size: 0.76rem; color: var(--text-light); }
+
+    /* ── CONTACT ── */
+    #contact { background: var(--navy-dark); }
+
+    #contact .section-title { color: var(--white); }
+    #contact .section-label { color: #fca5a5; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      margin-top: 48px;
+    }
+
+    .contact-info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .contact-info-item { display: flex; gap: 16px; align-items: flex-start; }
+
+    .contact-info-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(196,30,58,0.12);
+      border: 1px solid rgba(196,30,58,0.3);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #fca5a5;
+    }
+
+    .contact-info-text strong {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 1px;
+      color: var(--ice-mid);
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .contact-info-text a,
+    .contact-info-text span {
+      color: var(--white);
+      text-decoration: none;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    .contact-info-text a:hover { color: var(--ice-mid); }
+
+    .hours-panel {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 32px;
+    }
+
+    .hours-panel h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.78rem;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 20px;
+    }
+
+    .hours-list { list-style: none; display: flex; flex-direction: column; gap: 2px; }
+
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .hours-row:last-child { border-bottom: none; }
+
+    .hours-day    { color: var(--ice-mid); }
+    .hours-time   { color: var(--white); font-weight: 500; }
+    .hours-closed { color: #fca5a5; font-weight: 500; }
+
+    /* ── MAP ── */
+    .map-section {
+      background: var(--navy-dark);
+      padding-top: 0;
+      padding-bottom: 80px;
+    }
+
+    .map-container {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.1);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 400px;
+      display: block;
+      border: none;
+    }
+
+    .map-cta {
+      display: flex;
+      justify-content: center;
+      margin-top: 24px;
+    }
+
+    .map-directions-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--white);
+      color: var(--navy-dark);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 16px 44px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .map-directions-btn:hover { background: var(--ice); transform: translateY(-2px); }
+
+    @media (max-width: 768px) { .map-container iframe { height: 280px; } }
+
+    /* ── FAQ ── */
+    #faq { background: var(--off-white); }
+
+    .faq-intro { text-align: center; max-width: 600px; margin: 0 auto; }
+
+    .faq-list { max-width: 760px; margin: 48px auto 0; }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      background: var(--white);
+    }
+
+    .faq-question {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 24px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--navy-dark);
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      transition: background 200ms;
+    }
+
+    .faq-question:hover { background: var(--off-white); }
+
+    .faq-chevron {
+      width: 20px;
+      height: 20px;
+      color: var(--red);
+      transition: transform 250ms;
+      flex-shrink: 0;
+      margin-left: 16px;
+    }
+
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
+
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 320ms ease; }
+
+    .faq-answer-inner {
+      padding: 0 24px 20px;
+      font-size: 0.92rem;
+      color: var(--text-mid);
+      line-height: 1.75;
+    }
+
+    .faq-item.open .faq-answer { max-height: 300px; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #030a14;
+      color: var(--ice-mid);
+      padding: 56px 5% 24px;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      margin-bottom: 28px;
+    }
+
+    .footer-brand-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 1.5rem;
+      color: var(--white);
+      letter-spacing: 3px;
+      margin-bottom: 6px;
+    }
+
+    .footer-brand-sub {
+      font-size: 0.72rem;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 16px;
+    }
+
+    .footer-brand-desc {
+      font-size: 0.87rem;
+      line-height: 1.7;
+      color: var(--text-light);
+      max-width: 300px;
+    }
+
+    .footer-col h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.75rem;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 16px;
+    }
+
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+
+    .footer-col a,
+    .footer-col span {
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 0.87rem;
+      transition: color 200ms;
+    }
+
+    .footer-col a:hover { color: var(--white); }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      color: var(--text-light);
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1100px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 900px) {
+      .why-grid { grid-template-columns: repeat(2, 1fr); }
+      #about { grid-template-columns: 1fr; gap: 48px; }
+      .about-badge { right: 0; }
+    }
+
+    @media (max-width: 768px) {
+      .hero { grid-template-columns: 1fr; min-height: auto; padding: 56px 5%; }
+      .hero-images { display: none; }
+      .trust-bar { grid-template-columns: repeat(2, 1fr); }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; gap: 36px; }
+      .footer-top { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+    }
+
+    @media (max-width: 540px) {
+      .services-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .trust-bar { grid-template-columns: 1fr; }
+      .hero-ctas { flex-direction: column; }
+      .btn-primary, .btn-secondary { justify-content: center; }
+      section { padding: 64px 5%; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="#home" class="nav-logo">
+    <svg class="nav-logo-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="22" cy="22" r="21" fill="#c41e3a" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+      <ellipse cx="22" cy="26" rx="10" ry="9" fill="white" opacity="0.95"/>
+      <circle cx="22" cy="15" r="6.5" fill="white" opacity="0.95"/>
+      <circle cx="16.5" cy="10.5" r="3" fill="white" opacity="0.95"/>
+      <circle cx="27.5" cy="10.5" r="3" fill="white" opacity="0.95"/>
+      <circle cx="19.5" cy="14.5" r="1.3" fill="#0b1d3a"/>
+      <circle cx="24.5" cy="14.5" r="1.3" fill="#0b1d3a"/>
+      <ellipse cx="22" cy="17.5" rx="1.5" ry="1" fill="#0b1d3a"/>
+    </svg>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">VERCO</span>
+      <span class="nav-logo-tagline">Cold Storage &amp; Refrigeration</span>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why-us">Why Us</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="tel:+20237082375" class="nav-cta">Call Now</a></li>
+  </ul>
+
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open navigation menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#why-us">Why Choose Us</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      NFSA Certified &nbsp;·&nbsp; Est. 1980
+    </div>
+    <h1>Egypt's Trusted <span>Cold Chain</span> Partner Since 1980</h1>
+    <p class="hero-sub">
+      Over 45 years of professional cold storage and refrigerated logistics — serving supermarkets, factories, exporters, and food businesses across Egypt with government-certified reliability.
+    </p>
+    <div class="hero-ctas">
+      <a href="tel:+20237082375" class="btn-primary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.67 19.79 19.79 0 01.08 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        Call Now
+      </a>
+      <a href="#services" class="btn-secondary">
+        Our Services
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-images" aria-hidden="true">
+    <div class="hero-img-panel">
+      <div class="panel-placeholder">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+        FACILITY
+      </div>
+    </div>
+    <div class="hero-img-panel">
+      <div class="panel-placeholder">
+        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        FLEET
+      </div>
+    </div>
+    <div class="hero-img-panel">
+      <div class="panel-placeholder">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        CERTIFIED
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item">
+    <div class="trust-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+    </div>
+    <div class="trust-text">
+      <strong>Since 1980</strong>
+      <span>45+ Years of Excellence</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+    </div>
+    <div class="trust-text">
+      <strong>8 Storage Rooms</strong>
+      <span>Multi-Temperature Facilities</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    </div>
+    <div class="trust-text">
+      <strong>NFSA Certified</strong>
+      <span>National Food Safety Authority</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+    </div>
+    <div class="trust-text">
+      <strong>Refrigerated Fleet</strong>
+      <span>End-to-End Cold Delivery</span>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="services-header">
+    <p class="section-label">What We Offer</p>
+    <h2 class="section-title">Complete Cold Chain Solutions</h2>
+    <p class="section-sub">From storage to doorstep delivery, we provide end-to-end temperature-controlled services that keep your products safe, fresh, and compliant.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+      </div>
+      <h3>Cold Storage Rooms</h3>
+      <p>8 large-capacity refrigeration rooms built for commercial-scale storage. Secured, monitored, and climate-controlled around the clock.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 2h19l-1.5 9H4L2.5 2z"/><path d="M7 21a2 2 0 100-4 2 2 0 000 4z"/><path d="M17 21a2 2 0 100-4 2 2 0 000 4z"/><path d="M4 11l1 6h14l1-6"/></svg>
+      </div>
+      <h3>All-Temperature Preservation</h3>
+      <p>Chilled, frozen, and deep-frozen storage for every product type — fruits, vegetables, meat, fish, dairy, and all food categories.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+      </div>
+      <h3>Refrigerated Logistics</h3>
+      <p>Our dedicated fleet of refrigerated trucks delivers your goods with the same temperature control maintained from our facility to your door.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3>Food Safety Compliance</h3>
+      <p>NFSA-certified storage practices and ISO food standards ensure every product we handle meets Egypt's highest food safety requirements.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-image-stack">
+    <div class="about-img-main">
+      <img src="facility.png" alt="Verco cold storage and refrigeration facility in Giza, Egypt, with refrigerated delivery fleet" loading="lazy">
+    </div>
+    <div class="about-badge">
+      <strong>45+</strong>
+      <span>YEARS TRUSTED</span>
+    </div>
+  </div>
+
+  <div class="about-content">
+    <p class="section-label">Our Story</p>
+    <h2 class="section-title">Built on Trust.<br>Proven by Decades.</h2>
+    <p class="about-text">
+      Founded by Farouk Mahmoud El-Sayed, Verco has been at the heart of Egypt's cold chain industry since 1980. What began as a pioneering cold storage operation on Al-Barajil Road in Giza has grown into a full-service refrigeration and logistics company trusted by supermarkets, exporters, manufacturers, and food businesses nationwide.
+    </p>
+
+    <p class="about-text" style="font-weight:600;color:var(--navy-dark);margin-top:8px;">Our Vision</p>
+    <p class="about-text">
+      To become one of the leading companies in food preservation and cold storage in the Arab Republic of Egypt — continuously advancing, innovating, and achieving sustainability at both local and national levels. We uphold our practical expertise and comply with quality standards and food safety authority guidelines to deliver safe, healthy, high-quality products for a healthier community.
+    </p>
+
+    <p class="about-text" style="font-weight:600;color:var(--navy-dark);margin-top:8px;">Our Mission</p>
+    <p class="about-text">
+      To preserve and store food through freezing and refrigeration, providing safe and healthy products year-round that meet Egyptian standard specifications — always striving to satisfy our clients, meet market requirements within the framework of corporate social responsibility, and contribute to the sustainable development of Egypt.
+    </p>
+
+    <ul class="about-list">
+      <li><span class="about-list-dot"></span>Serving both individual clients and large commercial businesses</li>
+      <li><span class="about-list-dot"></span>Certified by Egypt's National Food Safety Authority (NFSA)</li>
+      <li><span class="about-list-dot"></span>ISO food safety standards compliant across all operations</li>
+      <li><span class="about-list-dot"></span>Complete cold chain: professional storage + refrigerated delivery</li>
+    </ul>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why-us">
+  <div class="why-header">
+    <p class="section-label">Why Verco</p>
+    <h2 class="section-title">The Partner You Can Rely On</h2>
+    <p class="section-sub">Businesses across Egypt choose Verco for our credentials, infrastructure, and 45 years of proven performance.</p>
+  </div>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <h3>45+ Years of Experience</h3>
+      <p>Since 1980, we've built an unmatched track record in cold storage. Our experience means fewer surprises, faster solutions, and total reliability for your business.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3>Government Certified</h3>
+      <p>Fully certified by Egypt's National Food Safety Authority (NFSA) and compliant with ISO food standards — your products are stored legally and to the highest safety benchmarks.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+      </div>
+      <h3>End-to-End Cold Chain</h3>
+      <p>We don't just store your goods — we deliver them. Our refrigerated trucks maintain the cold chain continuously from our facility directly to your destination.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="cert-intro">
+    <p class="section-label">Our Credentials</p>
+    <h2 class="section-title">Certified for Your Peace of Mind</h2>
+    <p class="section-sub">Our certifications are proof of our commitment to food safety, quality, and professional standards — recognised by the Egyptian government and international bodies.</p>
+  </div>
+
+  <div class="cert-grid">
+    <div class="cert-card">
+      <div class="cert-logo-wrap">
+        <img src="nfsa-logo.png" alt="National Food Safety Authority Egypt certification logo" loading="lazy"
+             onerror="this.style.display='none';document.getElementById('nfsa-fallback').style.display='flex'">
+        <div id="nfsa-fallback" style="display:none;width:100px;height:100px;background:linear-gradient(135deg,#1e7fbb,#1a9e50);border-radius:50%;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-weight:900;font-size:1.3rem;color:white;letter-spacing:1px;">NFSA</div>
+      </div>
+      <h3>National Food Safety Authority</h3>
+      <p>Official certification from Egypt's NFSA — guaranteeing our storage facilities meet the highest national standards for food safety, hygiene, and handling.</p>
+    </div>
+
+    <div class="cert-card">
+      <div class="cert-logo-wrap">
+        <div class="iso-badge">
+          <span class="iso-badge-name">ISO</span>
+          <span class="iso-badge-sub">FOOD SAFETY</span>
+        </div>
+      </div>
+      <h3>ISO Food Safety Certification</h3>
+      <p>Internationally recognised food safety management standards applied across all our storage and logistics operations — from intake to final delivery.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="reviews-header">
+    <div>
+      <p class="section-label">Client Reviews</p>
+      <h2 class="section-title">Trusted by Businesses Across Egypt</h2>
+    </div>
+    <div class="google-rating">
+      <div class="rating-score">4.6</div>
+      <div>
+        <div class="rating-stars">
+          <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24" fill="currentColor" style="opacity:0.4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <div class="rating-count">34 Google Reviews</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <p class="review-text">"A very reputable and trustworthy company. Thank you, Verco."</p>
+      <div class="review-author">
+        <div class="review-avatar">MS</div>
+        <div>
+          <div class="review-name">Moaz Shalan</div>
+          <div class="review-date">Google Maps &nbsp;·&nbsp; A year ago</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <p class="review-text">"An important landmark and corner of Al-Barajil and its suburbs."</p>
+      <div class="review-author">
+        <div class="review-avatar">MH</div>
+        <div>
+          <div class="review-name">Man Houras</div>
+          <div class="review-date">Google Maps &nbsp;·&nbsp; Local Guide &nbsp;·&nbsp; 6 months ago</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <p class="review-text">"Very respectful people, extremely respectful. I recommend dealing with them."</p>
+      <div class="review-author">
+        <div class="review-avatar">JG</div>
+        <div>
+          <div class="review-name">Julia Gonzalez</div>
+          <div class="review-date">Google Maps &nbsp;·&nbsp; A year ago</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <p class="section-label">Get In Touch</p>
+  <h2 class="section-title">Ready to Store with Verco?</h2>
+
+  <div class="contact-grid">
+    <ul class="contact-info-list">
+      <li class="contact-info-item">
+        <div class="contact-info-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.67 19.79 19.79 0 01.08 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </div>
+        <div class="contact-info-text">
+          <strong>Phone</strong>
+          <a href="tel:+20237082375">02 3708 2375</a>
+        </div>
+      </li>
+      <li class="contact-info-item">
+        <div class="contact-info-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="contact-info-text">
+          <strong>Address</strong>
+          <span>Bashtil, Ossim, Giza Governorate, Egypt</span>
+        </div>
+      </li>
+      <li class="contact-info-item">
+        <div class="contact-info-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div class="contact-info-text">
+          <strong>Working Hours</strong>
+          <span>Sun – Thu &amp; Sat: 8:00 AM – 4:00 PM<br>Friday: Closed</span>
+        </div>
+      </li>
+    </ul>
+
+    <div class="hours-panel">
+      <h3>Opening Hours</h3>
+      <ul class="hours-list">
+        <li class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time">8:00 AM – 4:00 PM</span></li>
+        <li class="hours-row"><span class="hours-day">Monday</span><span class="hours-time">8:00 AM – 4:00 PM</span></li>
+        <li class="hours-row"><span class="hours-day">Tuesday</span><span class="hours-time">8:00 AM – 4:00 PM</span></li>
+        <li class="hours-row"><span class="hours-day">Wednesday</span><span class="hours-time">8:00 AM – 4:00 PM</span></li>
+        <li class="hours-row"><span class="hours-day">Thursday</span><span class="hours-time">8:00 AM – 4:00 PM</span></li>
+        <li class="hours-row"><span class="hours-day">Friday</span><span class="hours-closed">Closed</span></li>
+        <li class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">8:00 AM – 4:00 PM</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<div class="map-section">
+  <div style="padding: 0 5%;">
+    <div class="map-container">
+      <iframe
+        src="https://maps.google.com/maps?q=Verco+cold+storage+Bashtil+Ossim+Giza+Egypt&output=embed"
+        loading="lazy"
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Verco Cold Storage location on Google Maps"
+      ></iframe>
+    </div>
+    <div class="map-cta">
+      <a
+        href="https://www.google.com/maps/search/Verco+cold+storage+Bashtil+Ossim+Giza+Egypt"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="map-directions-btn"
+        aria-label="Get directions to Verco Cold Storage on Google Maps"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Get Directions
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="faq-intro">
+    <p class="section-label">Common Questions</p>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+  </div>
+
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question">
+        What types of products do you store?
+        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">We store virtually all food types — fruits, vegetables, meat, poultry, fish, seafood, dairy, and processed foods. Our multi-temperature rooms accommodate everything from fresh chilled produce to deep-frozen goods.</div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Do you accept individual clients or only businesses?
+        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">We welcome both individual clients and commercial businesses of all sizes. Whether you are a supermarket chain, restaurant, factory, exporter, or an individual needing storage space, Verco has a solution for you.</div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Do you offer delivery and logistics services?
+        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Yes. Verco operates a dedicated fleet of refrigerated delivery trucks, providing full cold chain logistics from our storage facility to your location — maintaining the required temperature throughout the entire journey.</div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Are your facilities certified and government-inspected?
+        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Absolutely. Verco is fully certified by Egypt's National Food Safety Authority (NFSA) and compliant with ISO food safety management standards. Our facilities undergo regular inspections to ensure continued compliance with national and international regulations.</div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        What temperature ranges do your storage rooms maintain?
+        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Our 8 refrigeration rooms cover the full spectrum — chilled storage for fresh produce, frozen, and deep-frozen ranges. Contact us directly to discuss the specific temperature requirements for your products and we will match you with the right facility.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name">VERCO</div>
+      <div class="footer-brand-sub">Cold Storage &amp; Refrigeration</div>
+      <p class="footer-brand-desc">Egypt's trusted cold chain partner since 1980. NFSA-certified storage and refrigerated logistics for food businesses nationwide.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">Why Choose Us</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+20237082375">02 3708 2375</a></li>
+        <li><span>Bashtil, Ossim, Giza, Egypt</span></li>
+        <li><span>Sun–Thu &amp; Sat: 8AM–4PM</span></li>
+        <li><span>Friday: Closed</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2025 Verco Cold Storage &amp; Refrigeration. All rights reserved.</span>
+    <span>Bashtil, Ossim, Giza Governorate, Egypt</span>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu
+  const hamburger = document.getElementById('hamburgerBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+</script>
+</body>
+</html>
